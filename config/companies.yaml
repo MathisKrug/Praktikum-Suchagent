@@ -278,6 +278,13 @@ companies:
   status: auto
   config:
     base: https://careers.reckitt.com
+- key: zeiss
+  name: ZEISS
+  sector: entdeckt
+  adapter: lever
+  status: auto
+  config:
+    company_id: zeiss
 search_terms:
 - Praktikum
 - Praktikant
