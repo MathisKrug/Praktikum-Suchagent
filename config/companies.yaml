@@ -71,11 +71,10 @@ companies:
 - key: lvmh
   name: LVMH
   sector: fashion
-  adapter: generic_html
-  status: unverified
+  adapter: smartrecruiters
+  status: repariert
   config:
-    url: https://www.lvmh.com/en/join-us/our-job-offers
-    link_selector: a[href*='job']
+    company_id: lvmh
 - key: kering
   name: Kering
   sector: fashion
