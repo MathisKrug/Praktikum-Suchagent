@@ -284,6 +284,13 @@ companies:
   status: auto
   config:
     company_id: zeiss
+- key: hubertburdamedia
+  name: Hubert Burda Media
+  sector: entdeckt
+  adapter: smartrecruiters
+  status: auto
+  config:
+    company_id: hubertburdamedia
 search_terms:
 - Praktikum
 - Praktikant
